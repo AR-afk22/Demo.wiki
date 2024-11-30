@@ -1,4 +1,4 @@
-#Table of Contents
-1. [Introduction](#my-topic-title)
-2. [Sub-introduction](#my-topic-subtitle)
-3. [Introduction2](#my-topic-title)
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [Sub-introduction](#Sub-introduction)
+3. [Introduction2](#Introduction2)
