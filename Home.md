@@ -8,4 +8,7 @@ This is the beginning of Heading 1.
 
 ### Heading 3
 
+#### Contact
+[Reach Me On Mail](mailto:abheri.rc@gmail.com)
+
 Welcome to the Demo wiki!
