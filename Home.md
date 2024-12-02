@@ -14,8 +14,10 @@ Welcome to the Demo wiki!
 
 ### Heading 3
 <div align="left">
-           <a href=https://www.youtube.com/watch?v=PAfloEOBV_w
-           <img src=https://img.youtube.com/vi/PAfloEOBV_w/0.jpg" style="width:100%;">
+<a href=https://www.youtube.com/watch?v=PAfloEOBV_w 
+<img src="https://img.youtube.com/vi/PAfloEOBV_w/o.jpg"style="width:100%;">
+</a>
+</div>
 
 #### Contact
 [Reach Me On Mail](mailto:abheri.rc@gmail.com)
